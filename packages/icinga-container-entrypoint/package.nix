@@ -1,17 +1,17 @@
 { buildGoModule, fetchFromGitHub }:
 buildGoModule rec {
   pname = "icinga-container-entrypoint";
-  version = "0-unstable-2026-11-30";
+  version = "0-unstable-2026-12-08";
 
   src = fetchFromGitHub {
     owner = "Icinga";
     repo = "docker-icinga2";
-    rev = "ac8fd05af669a2842cade133de0a3c3a5b378194";
-    sha256 = "sha256-Vy1mMV2bBPpPqnfSzwTWiEKcgf3mxlsSyjNBBZIvvQM=";
+    rev = "af95b2b413fba211beec06c2c8a60cd2af45889e";
+    sha256 = "sha256-l6rJPhxxulG2KV2HDvxL96piDSFV/NjQmAMpt9PVoaI=";
   };
   sourceRoot = "${src.name}/entrypoint";
 
-  vendorHash = "sha256-80+6QM7uo+PoZmDcaXmnRR3LEmUbxLrWwlyoNeALRoo=";
+  vendorHash = "sha256-g5PB30YmeHitZZiY2Y7r0bnALu8SuN81uA1chTkQMM8=";
 
   meta = {
     mainProgram = "entrypoint";
